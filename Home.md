@@ -4,7 +4,7 @@ Welcome to the probe wiki!
 #|Abshike .c [mudhol
 #|vishwootm k [Hubli]
 #|preamp [Dharwad]
-#|![](https://images.app.goo.gl/dgt6pNyiS533zwe88)
+#|
 #Hobbiies
 #|Ganesh Binge watching
 #|Abshike.c Bike riding
